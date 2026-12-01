@@ -1,15 +1,6 @@
-/** Stub module Défi — port Selah Challenge à venir. */
+import { DefiApp } from '../modules/defi/DefiApp'
+
+/** Module Défi — Selah Infinity Challenge, localStorage uniquement. */
 export function Defi() {
-  return (
-    <section className="page page--module-stub">
-      <p className="eyebrow">Module</p>
-      <h1>Défi</h1>
-      <div className="placeholder-panel">
-        <p>
-          Stub — le port Selah Infinity Challenge arrivera dans une PR dédiée.
-          Retour hub via « ← Accueil ».
-        </p>
-      </div>
-    </section>
-  )
+  return <DefiApp />
 }

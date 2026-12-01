@@ -11,7 +11,8 @@ Replay atomique de [Kyul2022/Productivity](https://github.com/Kyul2022/Productiv
 
 - Monorepo npm workspaces : `apps/web`
 - Hub Maxit : grille Accueil, modules plein écran, retour Accueil
-- Stubs : Planner, Défi, Compte (auth plus tard)
+- Stubs : Planner, Compte (auth plus tard)
+- Défi : module local (accueil, suivi, calendrier, récompenses, réglages, lien WhatsApp). Persistance `localStorage` (`selah-infinity-config` / `selah-infinity-data`). Pas de sync Supabase.
 - Pages : `base` `/Selah/` si `GITHUB_PAGES=true`
 
 ## Prefs à respecter
@@ -22,6 +23,6 @@ Replay atomique de [Kyul2022/Productivity](https://github.com/Kyul2022/Productiv
 
 ## Ne pas faire dans le shell
 
-- Porter les modules complets Infinity / Selah Challenge
-- Brancher Supabase auth/sync
+- Porter le Planner complet (PR dédiée)
+- Brancher Supabase auth/sync (Défi reste local)
 - Merger sans review mid

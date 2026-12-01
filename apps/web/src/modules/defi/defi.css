@@ -1,0 +1,41 @@
+/* Thème crème du module. Le shell pose color-scheme: dark sur :root ;
+   sans ceci, les champs natifs deviennent illisibles (texte brun sur fond sombre). */
+.defi-root {
+  color-scheme: light;
+  color: #4a3826;
+  min-height: 100%;
+}
+
+.defi-root input,
+.defi-root textarea,
+.defi-root select {
+  background: #fff;
+  color: #4a3826;
+}
+
+.defi-root input::placeholder,
+.defi-root textarea::placeholder {
+  color: #8a7357;
+}
+
+@keyframes defiTomber {
+  0% {
+    transform: translateY(-12vh) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) rotate(280deg);
+    opacity: 0;
+  }
+}
+
+@keyframes defiApparaitre {
+  from {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
