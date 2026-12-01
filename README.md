@@ -8,11 +8,11 @@ Archive de référence : [Kyul2022/Productivity](https://github.com/Kyul2022/Pro
 ## Cette PR (shell)
 
 - Vite + React + TypeScript + `vite-plugin-pwa`
-- Hub Accueil (grille d’apps) · stubs Planner / Défi · Compte · Réglages
+- Hub Accueil (grille d’apps) · stub Planner · module Défi (localStorage) · Compte · Réglages
 - Base GitHub Pages : `/Selah/`
 - CTA install PWA au-dessus de la grille (prefs Accueil)
 
-Modules complets, auth Supabase et migrations : PRs suivantes.
+Planner complet, auth Supabase et migrations : PRs suivantes. Défi tourne hors ligne sur cet appareil.
 
 ## Stack prévue
 
@@ -47,6 +47,7 @@ Build Pages pose `GITHUB_PAGES=true` → `base` Vite `/Selah/` ; `BrowserRouter`
 ## Shell (hub Maxit)
 
 - Accueil = grille d’apps ; Planner / Défi s’ouvrent plein écran (chrome « ← Accueil », pas de nav bas)
+- Défi : écrans accueil, suivi, calendrier, récompenses, réglages du module, partage WhatsApp. Données dans `localStorage` uniquement.
 - Bas de nav hub : Accueil · Compte · Réglages
 - Install CTA sous brand/lede, avant la grille
 
